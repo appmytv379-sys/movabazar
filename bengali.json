@@ -1,5 +1,35 @@
 [
     {
+        "id": "6ab58b45c486f7a9289d22e0",
+        "category": "Bengali",
+        "director": "Dev",
+        "genre": [
+            "Action",
+            "Drama",
+            "Romance"
+        ],
+        "imdbRating": "5.7",
+        "imdbVotes": 0,
+        "language": "Bengali",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/4LZicuYkdcgu3AqLS0iuAGwgIOG.jpg",
+        "releaseDate": "15-10-2026",
+        "sliderUrl": "https://live.metahub.space/background/medium/tt39444922/img",
+        "status": "on",
+        "storyline": "After years apart, two people reunite for a fresh start. A story of deep emotion, romance, and action about love that endures and a reunion destined to happen.",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/desu7/39444922",
+        "streamType": "live_fetch",
+        "title": "DeSu7 (2026)",
+        "headers": {
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+            "sec-ch-ua-platform": "\"Windows\"",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "same-site"
+        }
+    },
+    {
         "id": "6a89ef93507ba65baecc4fb3",
         "category": "Bengali",
         "director": "Pathikrit Basu",
@@ -16,17 +46,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt37707854/img",
         "status": "on",
         "storyline": "A biopic of Ananta Singha. Some calls him dacoit, some calls him a rebellion. This adaptation gives the viewer a chance to know him as a whole, a person and as a revolutionary communist leader.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/keu-bole-biplobi-keu-bole-dakat/37707854",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/keu-bole-biplobi-keu-bole-dakat/37707854",
         "streamType": "live_fetch",
         "title": "Keu Bole Biplobi, Keu Bole Dakat (2026)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -46,17 +76,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt41541567/img",
         "status": "on",
         "storyline": "Agun overcomes his childhood stage fright to become a world-famous rockstar. But with fame comes addiction, heartbreak, imprisonment, and the devastating loss of his voice. Supported by Aslam's friendship and Meera's love, he struggles to rebuild his life, only to be shattered once again by another tragic incident.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/rockstar/41541567",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/rockstar/41541567",
         "streamType": "live_fetch",
         "title": "Rockstar (2026)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -75,17 +105,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt38792109/img",
         "status": "on",
         "storyline": "On a foggy winter journey, the Bonolota Express carries strangers burdened by secrets whose lives begin to collide within the train’s confined corridors. As the night unfolds, personal and political crises erupt, exposing hidden grief, moral decay, and moments of unexpected compassion amid chaos and revolt. By dawn, the train moves on, leaving its passengers irrevocably changed by a single journey where illusions collapse and human truths emerge.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/bonolota-express/38792109",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/bonolota-express/38792109",
         "streamType": "live_fetch",
         "title": "Bonolota Express (2026)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -104,17 +134,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt38349049/img",
         "status": "on",
         "storyline": "Joy lives in London with his daughter. He wants his parents to stay with them in London, but his father, who runs a hotel in Kolkata, refuses to go to London.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/projapati-2/38349049",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/projapati-2/38349049",
         "streamType": "live_fetch",
         "title": "Projapati 2 (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -133,17 +163,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt38077601/img",
         "status": "on",
         "storyline": "In the bustling, nostalgic lanes of North Kolkata, Sumit Dasgupta, a 40-year-old software engineer, lives a routine-driven life with his teenage daughter, Mohor. Ever since his wife, Supriya, passed away unexpectedly a year ago, Sumit has been struggling to balance his demanding job and single parenthood.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/ranna-baati/38077601",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/ranna-baati/38077601",
         "streamType": "live_fetch",
         "title": "Ranna Baati (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -161,17 +191,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt38779817/img",
         "status": "on",
         "storyline": "When little Poriimonii returns home from a vacation with a new friend, her family's life begins to spiral into eerie confusion.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/poriimonii/38779817",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/poriimonii/38779817",
         "streamType": "live_fetch",
         "title": "Poriimonii (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -191,17 +221,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt15891690/img",
         "status": "on",
         "storyline": "A mystical tale of Bengal's defining era, where an unlikely hero transforms into a legendary figure through extraordinary deeds and becomes forever woven into the fabric of cultural memory.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/raghu-dakat/15891690",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/raghu-dakat/15891690",
         "streamType": "live_fetch",
         "title": "Raghu Dakat (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -219,17 +249,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt36132462/img",
         "status": "on",
         "storyline": "Months after the failed assassination attempt on President Animesh Chatterjee, investigator Pankaj Sinha and SP Sanjukta Mitra uncover a deadly plot, Mission M2, led by Munir Alam.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/raktabeej-2/36132462",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/raktabeej-2/36132462",
         "streamType": "live_fetch",
         "title": "Raktabeej 2 (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -249,17 +279,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt27794798/img",
         "status": "on",
         "storyline": "Set against the backdrop of British colonial rule, Devi Chowdhurani tells the untold story of India's first female freedom fighter. From a humble villager to a fearless rebel, she rises against oppression with the support of Hindu monks, leading the first armed revolution against the British East India Company. A tale of courage, sacrifice, and resilience, this historical epic brings to life a forgotten chapter of India's fight for freedom.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/devi-chowdhurani/27794798",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/devi-chowdhurani/27794798",
         "streamType": "live_fetch",
         "title": "Devi Chowdhurani (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -278,17 +308,17 @@
         "sliderUrl": "https://image.tmdb.org/t/p/w500/n3sTp5O2D5Bj4EVTS7RldHGXfKq.jpg",
         "status": "on",
         "storyline": "Kanya is an emotional drama that follows sisters Sudipa and Sukanya, who are reunited after 10 years due to their father's illness. The reunion takes a shocking turn when Sudipa discovers her younger sister, Sukanya, is now marrie...",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/kanya/38077586",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/kanya/38077586",
         "streamType": "live_fetch",
         "title": "Kanya (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -308,17 +338,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt37622942/img",
         "status": "on",
         "storyline": "Years ago, there lived a witch called Maya in the dense forest of Kalbuni. She dreamt of being the most powerful witch in the universe. To fulfil her dream, she started the process of summoning the dark lord 'Pishach'. She started kidnapping the new born girls from nearby villages and offered them to the 'mighty fire'.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/devi-ek-pretmanobir-panchali/37622942",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/devi-ek-pretmanobir-panchali/37622942",
         "streamType": "live_fetch",
         "title": "Devi - Ek Pretmanobir Panchali (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -337,17 +367,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt37813796/img",
         "status": "on",
         "storyline": "Jhor follows Michael, a suspended officer, on a mission to find two missing girls after his student Jane is mysteriously injured. As he uncovers hidden truths, the search reveals a dark side of society masked by light.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/jhor/37813796",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/jhor/37813796",
         "streamType": "live_fetch",
         "title": "Jhor (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -367,17 +397,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt38047829/img",
         "status": "on",
         "storyline": "Azad, a quiet courier with a painful past, kills a criminal by accident and becomes an online hero. Wanting more praise, he keeps targeting bad people. As his actions grow bolder, people compare him to Aka — a mysterious figure from the past known for punishing the guilty.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/series/aka/38047829",
+        "streamUrl": "https://www.moviesbazar.media/watch/series/aka/38047829",
         "streamType": "live_fetch",
         "title": "AKA (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -389,7 +419,7 @@
             "Drama",
             "Thriller"
         ],
-        "imdbRating": "4.4",
+        "imdbRating": "4.2",
         "imdbVotes": 0,
         "language": "Bengali",
         "posterUrl": "https://image.tmdb.org/t/p/w500/j6fdTUStPfK7Mz8yqsmcPDkfzPL.jpg",
@@ -397,17 +427,17 @@
         "sliderUrl": "https://m.media-amazon.com/images/M/MV5BZTNiMTc4MDQtNzU2My00ODk5LWI2YzgtMTQzYThkODExM2MxXkEyXkFqcGc@._V1_.jpg",
         "status": "on",
         "storyline": "No storyline available.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/bahurup/36019884",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/bahurup/36019884",
         "streamType": "live_fetch",
         "title": "Bahurup (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -426,17 +456,17 @@
         "sliderUrl": "https://image.tmdb.org/t/p/w500/3gFRK1OahzrjWccOM6XBm98qr31.jpg",
         "status": "on",
         "storyline": "In 1960s Kolkata, a determined woman transforms personal setbacks into triumph as she pioneers a revolutionary radio program at Akashvani, touching countless lives.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/bela/38045917",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/bela/38045917",
         "streamType": "live_fetch",
         "title": "Bela (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -455,17 +485,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt31325655/img",
         "status": "on",
         "storyline": "A small-town girl with dreams of love runs away to London, but an unexpected heartbreak forces her to choose between her old crush and the newfound friendship that could change her life forever.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/tobuo-bhalobashi/31325655",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/tobuo-bhalobashi/31325655",
         "streamType": "live_fetch",
         "title": "Tobuo Bhalobashi (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -485,17 +515,17 @@
         "sliderUrl": "https://images.metahub.space/background/medium/tt6376792/img",
         "status": "on",
         "storyline": "Megh is a married person, who works as manager of a tea estate in North Sikkim. In a certain crisis he became jobless and struggles to make ends problems of his life because there are not many options for livelihood around in the ...",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/dhumketu/6376792",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/dhumketu/6376792",
         "streamType": "live_fetch",
         "title": "Dhumketu (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -515,17 +545,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt37034643/img",
         "status": "on",
         "storyline": "On the eve of Eid, a grumpy, miserly loner Jahangir is visited by three mysterious guests, claiming to be ghosts. As they make him revisit his past, Jahangir is forced to confront the life he has built in bitterness and solitude. A heartwarming tale of regrets, memories and rediscovering love and laughter.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/utshob/37034643",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/utshob/37034643",
         "streamType": "live_fetch",
         "title": "Utshob (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -543,17 +573,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt33098141/img",
         "status": "on",
         "storyline": "Shashi, an urbane doctor, returns to his native village, a place seemingly mired in a backward way of life, for a short visit. As he becomes closely involved with the villagers, Shashi’s short stay threatens to become permanent.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/putulnacher-itikatha/33098141",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/putulnacher-itikatha/33098141",
         "streamType": "live_fetch",
         "title": "Putulnacher Itikatha (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -565,7 +595,7 @@
             "Family",
             "Romance"
         ],
-        "imdbRating": "6.2",
+        "imdbRating": "6.1",
         "imdbVotes": 0,
         "language": "Bengali",
         "posterUrl": "https://image.tmdb.org/t/p/w500/orYv1vPk6QRFEDMPlzXhRYXhGkf.jpg",
@@ -573,17 +603,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt37137016/img",
         "status": "on",
         "storyline": "In a fading North Calcutta Rajbari, Titli clings to routine after her husband Shaon vanishes. As Durga Puja nears, Megh arrives, an unexpected guest who brings warmth and a painful revel of thought. Amid rituals and memories, unspoken grief surfaces, stirring buried emotions, silent longing, and the ache of unfinished stories.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/grihapravesh/37137016",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/grihapravesh/37137016",
         "streamType": "live_fetch",
         "title": "Grihapravesh (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -602,17 +632,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt29117505/img",
         "status": "on",
         "storyline": "A student finds a mysterious stone at a temple and turns to his quirky teacher for help, unleashing supernatural forces that change their lives.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/pokkhirajer-dim/29117505",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/pokkhirajer-dim/29117505",
         "streamType": "live_fetch",
         "title": "Pokkhirajer Dim (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -630,17 +660,17 @@
         "sliderUrl": "https://image.tmdb.org/t/p/w500/bduQjXfhVamYFaVTNddJmw6Eclb.jpg",
         "status": "on",
         "storyline": "No storyline available.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/aapish-the-office/72292997",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/aapish-the-office/72292997",
         "streamType": "live_fetch",
         "title": "Aapish (The Office) (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -659,17 +689,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt36293840/img",
         "status": "on",
         "storyline": "A group of masked assailants storms the office of the country’s top television channel, taking the staff and a prominent minister, who was there for an interview, hostage. While the nation's law enforcement agencies race to uncover the identity of the mastermind behind the attack, the mastermind reveals himself live on the channel’s program, exposing the stories of ordinary people who have fallen victim to high-level corruption. Thus begins a rampage against the injustices of the system.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/taandob/36293840",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/taandob/36293840",
         "streamType": "live_fetch",
         "title": "Taandob (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -688,17 +718,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt36958465/img",
         "status": "on",
         "storyline": "Once, the Chakrabortys of Manikpur were a thriving family of 34, united in laughter, meals, and the grand celebration of Raas. In the 90s, Rajat left for Kolkata to chase his ambitions, leaving behind his wife Annapurna and son Somnath. Raised among his cousins, Somnath grew closer to his grandmother than his mother. When he was twelve, Annapurna succumbed to a terminal illness. Rajat, unaware until his return, was consumed by anger and left Manikpur with his son, vowing never to return.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/raas/36958465",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/raas/36958465",
         "streamType": "live_fetch",
         "title": "Raas (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -717,17 +747,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt34936199/img",
         "status": "on",
         "storyline": "Nishan spent more than twelve years behind bars. The story begins as he steps out of prison, only to find that the world he left behind has changed drastically. Society refuses to accept him as one of its own. Thus begins Nishan's struggle to survive in an unfamiliar world.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/daagi/34936199",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/daagi/34936199",
         "streamType": "live_fetch",
         "title": "Daagi (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -739,7 +769,7 @@
             "Mystery",
             "Thriller"
         ],
-        "imdbRating": "7.7",
+        "imdbRating": "7.6",
         "imdbVotes": 0,
         "language": "Bengali",
         "posterUrl": "https://image.tmdb.org/t/p/w500/7eQ0JqRSBwzvd2ULOiQzpdEXaU0.jpg",
@@ -747,17 +777,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt36733805/img",
         "status": "on",
         "storyline": "The adventure that began in Sonar Kella continues. Haunted by visions of a hidden treasure, Mukul Dhars fate is on the line. As danger closes in, Bimal, Rubi, and Kumar set off on a thrilling journey through the secrets of Jaisalmer Fort. Chasing riddles, uncovering legends, and seeking a mythical stone, they venture into a world that could change their lives forever.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/sonar-kellay-jawker-dhan/36733805",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/sonar-kellay-jawker-dhan/36733805",
         "streamType": "live_fetch",
         "title": "Sonar Kellay Jawker Dhan (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -767,7 +797,7 @@
         "genre": [
             "Drama"
         ],
-        "imdbRating": "7.6",
+        "imdbRating": "7.5",
         "imdbVotes": 0,
         "language": "Bengali",
         "posterUrl": "https://image.tmdb.org/t/p/w500/vLCPuA8AaQMZD13rrR79BSYq7Yy.jpg",
@@ -775,17 +805,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt34365614/img",
         "status": "on",
         "storyline": "Babin, Dolly, and Tyre are three slum kids with big dreams of becoming a doctor, nurse, and engineer. When Babin's father falls critically ill, they steal an oxygen cylinder that sets off a chain of events.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/onko-ki-kothin/34365614",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/onko-ki-kothin/34365614",
         "streamType": "live_fetch",
         "title": "Onko Ki Kothin (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -804,17 +834,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt36956307/img",
         "status": "on",
         "storyline": "Eken Babu arrives in Benaras with Bapi and Pramatha and soon finds himself entangled in a perplexing mystery. Strange coded messages lead him to a sinister conspiracy threatening the Masaan Holi festival. Racing against time, he must outsmart shadowy figures to save the sacred city from chaos.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/the-eken-benaras-e-bibhishika/36956307",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/the-eken-benaras-e-bibhishika/36956307",
         "streamType": "live_fetch",
         "title": "The Eken: Benaras e Bibhishika (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -825,7 +855,7 @@
             "Family",
             "Drama"
         ],
-        "imdbRating": "7.6",
+        "imdbRating": "7.5",
         "imdbVotes": 0,
         "language": "Bengali",
         "posterUrl": "https://image.tmdb.org/t/p/w500/lWm7SqfQinMw3IC3KhqObbH9ETO.jpg",
@@ -833,17 +863,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt30318492/img",
         "status": "on",
         "storyline": "A modern family drama unfolds around a unique concept an office-based old-age crèche started by the boss's mother. This innovative initiative not only enhances employee productivity but also fosters a more caring and inclusive work environment.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/amar-boss/30318492",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/amar-boss/30318492",
         "streamType": "live_fetch",
         "title": "Amar Boss (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -862,17 +892,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt31951179/img",
         "status": "on",
         "storyline": "Liza made a difficult decision at the moment of the birth of her illegitimate child in the hospital. So she had no choice but to abandon the child in the dustbin. As she was leaving the baby in a dumpster on the road behind the hospital in the dark of night, she came face to face with Dr. Tithi—the very doctor who had delivered Liza's baby in the operating theater. Tithi brought her back to the hospital and began to tell her a story. A story intertwined with Tithi herself, a 6-year-old girl named Pakhi, and a wild-hearted man named Johnny.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/jongli/31951179",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/jongli/31951179",
         "streamType": "live_fetch",
         "title": "Jongli (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -882,7 +912,7 @@
         "genre": [
             "Comedy"
         ],
-        "imdbRating": "6.7",
+        "imdbRating": "6.6",
         "imdbVotes": 0,
         "language": "Bengali",
         "posterUrl": "https://image.tmdb.org/t/p/w500/hA46NB5ii9wTdTubKnJAKtpIU5Y.jpg",
@@ -890,17 +920,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt31655124/img",
         "status": "on",
         "storyline": "It is a fun filled story of two middle aged fathers who are rivals according to their cultures , and when their children falls in love and tries their hardest subsequently in a simple and crazy way to bring them together to make t...",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/hungamaa-com/31655124",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/hungamaa-com/31655124",
         "streamType": "live_fetch",
         "title": "Hungamaa.Com (2025)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -919,17 +949,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt34386263/img",
         "status": "on",
         "storyline": "What happens when a devoted father is rejected by the son he raised? As he seeks justice in court, will the family heal, or will the divide grow deeper?",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/shontaan/34386263",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/shontaan/34386263",
         "streamType": "live_fetch",
         "title": "Shontaan (2024)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -949,17 +979,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt30701950/img",
         "status": "on",
         "storyline": "Shyam comes from the remote areas of Purulia to work as a laborer in the coal mines of the Damodar Valley. The story of Mohan and Shyam will proceed with their rise, reckoning of friendship.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/khadaan/30701950",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/khadaan/30701950",
         "streamType": "live_fetch",
         "title": "Khadaan (2024)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -978,17 +1008,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt30630336/img",
         "status": "on",
         "storyline": "Tekka is the story of Iqlakh, a janitor who has lost his job and is out to get it back by holding a schoolgirl hostage in a building. ACP Maya comes in, a woman who is trying to conceive. Add to the mix a young journalist pair, Brishti and Tintin, and we have a sentimental thriller in an office building spanning 48 hours, full of melodrama.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/tekka/30630336",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/tekka/30630336",
         "streamType": "live_fetch",
         "title": "Tekka (2024)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1006,17 +1036,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt31261183/img",
         "status": "on",
         "storyline": "Porimol, a humble factory worker, dreams of changing his luck. After losing his job and facing mounting struggles, something mysterious happens that grants him the ability to predict the future.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/shastri/31261183",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/shastri/31261183",
         "streamType": "live_fetch",
         "title": "Shastri (2024)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1035,17 +1065,17 @@
         "sliderUrl": "https://images.metahub.space/background/medium/tt30415138/img",
         "status": "on",
         "storyline": "Follows a born killer who rises to power and becomes the biggest toofan",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/toofan/30415138",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/toofan/30415138",
         "streamType": "live_fetch",
         "title": "Toofan (2024)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1065,17 +1095,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt30490361/img",
         "status": "on",
         "storyline": "A kidnapper and a crafty thief get tangled in a chaotic kidnapping mission in London, but their unlikely romance and hilarious schemes lead to unexpected outcomes for everyone involved.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/babu-shona/30490361",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/babu-shona/30490361",
         "streamType": "live_fetch",
         "title": "Babu Shona (2024)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1094,17 +1124,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt28670752/img",
         "status": "on",
         "storyline": "The notorious Bimal Mandal, who ruled the Rishra-Hindmotor-Konnagar area for years, gets arrested by Dibakar Sen. However, he gets away due to lack of evidence. Soon, Dibakar and Hubba, seem to become alter egos of one another and morality gets blurred.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/hubba/28670752",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/hubba/28670752",
         "streamType": "live_fetch",
         "title": "Hubba (2024)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1114,7 +1144,7 @@
         "genre": [
             "Drama"
         ],
-        "imdbRating": "8.7",
+        "imdbRating": "8.6",
         "imdbVotes": 0,
         "language": "Bengali",
         "posterUrl": "https://image.tmdb.org/t/p/w500/1py0lYz9p7BZU8BpesYTfx2WuoF.jpg",
@@ -1122,17 +1152,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt30843854/img",
         "status": "on",
         "storyline": "Amid the celebratory atmosphere of Durga Puja, after an unexpected tragedy, Alokananda, strives to maintain the illusion of happiness. As Aloka confronts the self-centeredness within their relationships, a poignant journey unfolds.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/bijoyar-pore/30843854",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/bijoyar-pore/30843854",
         "streamType": "live_fetch",
         "title": "Bijoyar Pore (2024)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1150,17 +1180,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt29923681/img",
         "status": "on",
         "storyline": "Deepak Pradhan, a young police officer, gets transferred to North Bengal where his junior officers are involved in corrupt practices. When disturbing events from the past start to surface and the pressure builds, will Deepak be able to hold on to his principles to save his integrity and loved ones?",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/pradhan/29923681",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/pradhan/29923681",
         "streamType": "live_fetch",
         "title": "Pradhan (2023)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1179,17 +1209,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt27561990/img",
         "status": "on",
         "storyline": "What happens when a serial killer terrorizes the city of Kolkata by mirroring the mythological stories of Vishnu and his ten avatars in his killing methods? A prequel crossover of Baishe Srabon and Vinci Da.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/dasham-avatar/27561990",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/dasham-avatar/27561990",
         "streamType": "live_fetch",
         "title": "Dasham Avatar (2023)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1209,17 +1239,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt28783466/img",
         "status": "on",
         "storyline": "Jongole Mitin Mashi is based on a story of anti-poaching of elephants and depicts the fight of Mitin against the enemies of the forest. Sequel to the 2019 detective thriller Mitin Mashi.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/jongole-mitin-mashi/28783466",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/jongole-mitin-mashi/28783466",
         "streamType": "live_fetch",
         "title": "Jongole Mitin Mashi (2023)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1237,17 +1267,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt28513338/img",
         "status": "on",
         "storyline": "A thriller revolving around a sudden blast in a Khagragarh firecracker unit, some 70 km away from then president of India's house, ahead of Durga Puja in 2014. Is there more than meets the eye?",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/raktabeej/28513338",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/raktabeej/28513338",
         "streamType": "live_fetch",
         "title": "Raktabeej (2023)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1266,17 +1296,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt29079885/img",
         "status": "on",
         "storyline": "A clerk named Sourav is busy with his boring job. One day, he gets a chance to meet his soulmate, Joyeeta, in a different environment. He struggles to meet her every day at the same time. But a mishap occurs which leads them to struggle to meet forever.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/kothay-tumi/29079885",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/kothay-tumi/29079885",
         "streamType": "live_fetch",
         "title": "Kothay Tumi (2023)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1291,20 +1321,20 @@
         "language": "Bengali",
         "posterUrl": "https://image.tmdb.org/t/p/w500/rMrVwQ96I4NC8cdsmHe7b65k1WA.jpg",
         "releaseDate": "10-08-2023",
-        "sliderUrl": "https://image.tmdb.org/t/p/w500/rMrVwQ96I4NC8cdsmHe7b65k1WA.jpg",
+        "sliderUrl": "https://live.metahub.space/background/medium/tt28289518/img",
         "status": "on",
-        "storyline": "Crime Branch officer Animesh Datta is on a mission to catch the mastermind of a girl child trafficking racket in the Sunderbans. Will he be able to track down the culprit before more young girls disappear?",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/abar-proloy/28289518",
+        "storyline": "Crowds of people in their Easter finery parade on the boardwalk near Green's Hotel, and near a pier in Atlantic City. Some people ride in stroller chairs, one man pushes a baby carriage, and the ladies hold their hats to keep them from being blown off in the wind.",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/abar-proloy/28289518",
         "streamType": "live_fetch",
         "title": "Abar Proloy (2023)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1324,17 +1354,17 @@
         "sliderUrl": "https://live.metahub.space/background/medium/tt19712072/img",
         "status": "on",
         "storyline": "The movie revolves around Chengiz, an underworld mafia from the 1970s to the mid-90s that ruled the streets of Calcutta.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/chengiz/19712072",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/chengiz/19712072",
         "streamType": "live_fetch",
         "title": "Chengiz (2023)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/122.0",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1352,17 +1382,17 @@
         "sliderUrl": "https://images.metahub.space/background/medium/tt8374266/img",
         "status": "on",
         "storyline": "Abir and his companions visit his ancestral mansion only to find that his dead uncle has left behind a series of clues for him to unearth the hidden treasure of Mughal prince Shah Shuja kept secured within the property.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/guptodhoner-sondhane/8374266",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/guptodhoner-sondhane/8374266",
         "streamType": "live_fetch",
         "title": "Guptodhoner Sondhane (2018)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1381,17 +1411,17 @@
         "sliderUrl": "https://images.metahub.space/background/medium/tt5534436/img",
         "status": "on",
         "storyline": "An anonymous criminal gang plot a series attack in Dhaka City and three young police officers work on this.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/dhaka-attack/5534436",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/dhaka-attack/5534436",
         "streamType": "live_fetch",
         "title": "Dhaka Attack (2017)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     },
     {
@@ -1411,17 +1441,17 @@
         "sliderUrl": "https://images.metahub.space/background/medium/tt5354160/img",
         "status": "on",
         "storyline": "A struggling actor becomes a professional impostor, hired to impersonate people for financial gain, but as he delves deeper into his work he becomes embroiled in trouble that threatens to unravel his life.",
-        "streamUrl": "https://www.moviesbazar.tv/watch/movie/aynabaji/5354160",
+        "streamUrl": "https://www.moviesbazar.media/watch/movie/aynabaji/5354160",
         "streamType": "live_fetch",
         "title": "Aynabaji (2016)",
         "headers": {
-            "referer": "https://www.moviesbazar.tv/",
-            "origin": "https://www.moviesbazar.tv",
-            "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "referer": "https://www.moviesbazar.media/",
+            "origin": "https://www.moviesbazar.media",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
             "sec-ch-ua-platform": "\"Windows\"",
             "sec-fetch-dest": "empty",
             "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site"
+            "sec-fetch-site": "same-site"
         }
     }
 ]
