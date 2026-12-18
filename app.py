@@ -17,7 +17,7 @@ class Colors:
     ENDC = '\033[0m'
     BOLD = '\033[1m'
 
-SITE_BASE = "https://www.moviesbazar.media"
+SITE_BASE = "https://www.moviesbazar.video"
 
 def get_random_headers():
     user_agents = [
@@ -256,7 +256,7 @@ async def process_single_movie(session, url, raw_movie_data, category_name, sema
 
 async def find_dynamic_api_base(session, html):
     patterns = [
-        r'(https://[a-zA-Z0-9-]+\.moviesbazar\.media)',
+        r'(https://[a-zA-Z0-9-]+\.moviesbazar\.video)',
         r'(https://moviesbazar-api-[a-zA-Z0-9-]+\.vercel\.app)'
     ]
     
@@ -275,7 +275,7 @@ async def find_dynamic_api_base(session, html):
                 if match and "www." not in match.group(1):
                     return match.group(1)
 
-    return "https://server.moviesbazar.media"
+    return "https://api.moviesbazar.video"
 
 async def scrape_category_async(base_cat_url, session):
     category_name = get_category_name(base_cat_url)
